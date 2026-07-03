@@ -1,0 +1,53 @@
+{
+  "recipe_id": "default",
+  "recipe_name": "default_process_recipe",
+  "version": "1.0.0",
+  "judgment": {
+    "width_mm": {
+      "minimum": 0.5,
+      "maximum": 10.0,
+      "warning_offset": 1.0
+    },
+    "height_mm": {
+      "minimum": 0.3,
+      "maximum": 6.0,
+      "warning_offset": 0.5
+    },
+    "area_mm2": {
+      "minimum": 0.1,
+      "maximum": 50.0,
+      "warning_offset": 1.0
+    },
+    "deviation_mm": {
+      "maximum": 3.0,
+      "warning_offset": 0.5
+    },
+    "min_confidence": 0.5,
+    "confidence_warning_threshold": 0.7,
+    "circularity": {
+      "minimum": 0.3,
+      "maximum": 1.0
+    },
+    "aspect_ratio": {
+      "minimum": 0.2,
+      "maximum": 5.0
+    }
+  },
+  "anomaly": {
+    "consecutive_ng_frames": 5,
+    "consecutive_warning_frames": 10,
+    "center_jump_threshold_px": 30.0,
+    "area_mutation_factor": 2.0,
+    "width_jump_ratio": 0.35,
+    "height_jump_ratio": 0.35,
+    "min_area_px": 20.0,
+    "window_size": 30
+  },
+  "stability": {
+    "window_size": 30,
+    "cv_warning": 0.15,
+    "cv_unstable": 0.35,
+    "offset_std_warning": 15.0,
+    "offset_std_unstable": 60.0
+  }
+}

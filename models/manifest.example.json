@@ -1,0 +1,32 @@
+{
+  "model_id": "meltpool-seg-yolov8nD",
+  "model_version": "meltpool-seg-yolov8nD-v1.0.0",
+  "backend": "onnx",
+  "task": "segmentation",
+  "input_size": {
+    "width": 640,
+    "height": 640
+  },
+  "classes": [
+    "melt_pool"
+  ],
+  "files": [
+    {
+      "path": "yolov8nD.onnx",
+      "sha256": null,
+      "size_bytes": null
+    },
+    {
+      "path": "yolov8nD.pt",
+      "sha256": null,
+      "size_bytes": null
+    }
+  ],
+  "dataset_version": "meltpool-combined-v1",
+  "metrics": {
+    "mask_iou": 0.0,
+    "precision": 0.0,
+    "recall": 0.0
+  },
+  "notes": "Example manifest. Fill sha256, size_bytes and metrics before factory handoff."
+}

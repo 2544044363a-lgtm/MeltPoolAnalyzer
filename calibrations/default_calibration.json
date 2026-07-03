@@ -1,0 +1,46 @@
+{
+  "calibration_version": "calib-default-v0",
+  "camera_id": "DEFAULT",
+  "camera_model": "development-video-source",
+  "lens_model": "unset",
+  "working_distance_mm": null,
+  "image_size": {
+    "width": 2448,
+    "height": 2048
+  },
+  "pixel_size_mm": null,
+  "camera_matrix": [
+    [
+      1000.0,
+      0.0,
+      1224.0
+    ],
+    [
+      0.0,
+      1000.0,
+      1024.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion_coefficients": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "weld_line": {
+    "x1": 100,
+    "y1": 360,
+    "x2": 1180,
+    "y2": 360,
+    "line_version": "line-default-v0"
+  },
+  "operator": "SYSTEM",
+  "created_at": "2024-01-01T00:00:00Z",
+  "notes": "Default development calibration. Metric output is disabled until pixel_size_mm is set."
+}

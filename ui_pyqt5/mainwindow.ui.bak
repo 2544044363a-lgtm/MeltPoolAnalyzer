@@ -1,0 +1,832 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1600</width>
+    <height>980</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1280</width>
+    <height>820</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>鐔旀睜鏅鸿兘娴嬮噺涓庡垎鏋愮郴缁?</string>
+  </property>
+  <widget class="QWidget" name="centralWidget">
+   <layout class="QVBoxLayout" name="layoutRoot">
+    <property name="spacing">
+     <number>10</number>
+    </property>
+    <property name="leftMargin">
+     <number>24</number>
+    </property>
+    <property name="topMargin">
+     <number>8</number>
+    </property>
+    <property name="rightMargin">
+     <number>24</number>
+    </property>
+    <property name="bottomMargin">
+     <number>10</number>
+    </property>
+    <item>
+     <widget class="QLabel" name="lblTitle">
+      <property name="minimumSize">
+       <size>
+        <width>0</width>
+        <height>54</height>
+       </size>
+      </property>
+      <property name="text">
+       <string>鐔?姹?鏅?鑳?娴?閲?涓?鍒?鏋?绯?缁?</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="layoutTopActions">
+      <property name="spacing">
+       <number>52</number>
+      </property>
+      <item>
+       <spacer name="spacerTopLeft">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>120</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnOpenCamera">
+        <property name="minimumSize">
+         <size>
+          <width>210</width>
+          <height>46</height>
+         </size>
+        </property>
+        <property name="text">
+         <string>鎵撳紑鐩告満</string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>icons/open-camera.svg</normaloff>icons/open-camera.svg</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>22</width>
+          <height>22</height>
+         </size>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnStartDetect">
+        <property name="minimumSize">
+         <size>
+          <width>210</width>
+          <height>46</height>
+         </size>
+        </property>
+        <property name="text">
+         <string>寮€濮嬫娴?</string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>icons/start-detect.svg</normaloff>icons/start-detect.svg</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>22</width>
+          <height>22</height>
+         </size>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnStopDetect">
+        <property name="minimumSize">
+         <size>
+          <width>210</width>
+          <height>46</height>
+         </size>
+        </property>
+        <property name="text">
+         <string>缁撴潫妫€娴?</string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>icons/stop-detect.svg</normaloff>icons/stop-detect.svg</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>22</width>
+          <height>22</height>
+         </size>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnCloseCamera">
+        <property name="minimumSize">
+         <size>
+          <width>210</width>
+          <height>46</height>
+         </size>
+        </property>
+        <property name="text">
+         <string>鍏抽棴鐩告満</string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>icons/close-camera.svg</normaloff>icons/close-camera.svg</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>22</width>
+          <height>22</height>
+         </size>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="spacerTopRight">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>120</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="layoutMainArea">
+      <property name="spacing">
+       <number>14</number>
+      </property>
+      <item>
+       <layout class="QVBoxLayout" name="layoutLeftPanel">
+        <property name="spacing">
+         <number>12</number>
+        </property>
+        <item>
+         <widget class="QGroupBox" name="grpMeltPoolMeasure">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Preferred" vsizetype="Fixed">
+            <horstretch>0</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="minimumSize">
+           <size>
+            <width>380</width>
+            <height>240</height>
+           </size>
+          </property>
+          <property name="title">
+           <string>鐔旀睜娴嬮噺</string>
+          </property>
+          <layout class="QGridLayout" name="layoutMeasureGrid">
+           <property name="leftMargin">
+            <number>14</number>
+           </property>
+           <property name="topMargin">
+            <number>30</number>
+           </property>
+           <property name="rightMargin">
+            <number>14</number>
+           </property>
+           <property name="bottomMargin">
+            <number>16</number>
+           </property>
+           <property name="horizontalSpacing">
+            <number>8</number>
+           </property>
+           <property name="verticalSpacing">
+            <number>12</number>
+           </property>
+           <item row="0" column="0">
+            <widget class="QLabel" name="lblWidthSet">
+             <property name="text">
+              <string>瀹藉害璁惧畾鍊?</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="1">
+            <widget class="QLineEdit" name="editWidthSet">
+             <property name="text">
+              <string>1.2</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="2">
+            <widget class="QLabel" name="lblWidthCurrent">
+             <property name="text">
+              <string>褰撳墠鍊?</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="3">
+            <widget class="QLineEdit" name="editWidthCurrent">
+             <property name="readOnly">
+              <bool>true</bool>
+             </property>
+             <property name="text">
+              <string>1.44</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QLabel" name="lblHeightSet">
+             <property name="text">
+              <string>楂樺害璁惧畾鍊?</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QLineEdit" name="editHeightSet">
+             <property name="text">
+              <string>2.4</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="2">
+            <widget class="QLabel" name="lblHeightCurrent">
+             <property name="text">
+              <string>褰撳墠鍊?</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="3">
+            <widget class="QLineEdit" name="editHeightCurrent">
+             <property name="readOnly">
+              <bool>true</bool>
+             </property>
+             <property name="text">
+              <string>2.26</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="0">
+            <widget class="QLabel" name="lblAreaSet">
+             <property name="text">
+              <string>闈㈢Н璁惧畾鍊?</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="1">
+            <widget class="QLineEdit" name="editAreaSet">
+             <property name="text">
+              <string>2.3</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="2">
+            <widget class="QLabel" name="lblAreaCurrent">
+             <property name="text">
+              <string>褰撳墠鍊?</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="3">
+            <widget class="QLineEdit" name="editAreaCurrent">
+             <property name="readOnly">
+              <bool>true</bool>
+             </property>
+             <property name="text">
+              <string>2.39</string>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="0" colspan="4">
+            <widget class="QLabel" name="lblThresholdTitle">
+             <property name="text">
+              <string>鍩哄噯闃堝€艰瀹?%)</string>
+             </property>
+            </widget>
+           </item>
+           <item row="4" column="0" colspan="2">
+            <widget class="QLineEdit" name="editThresholdLow">
+             <property name="text">
+              <string>40</string>
+             </property>
+            </widget>
+           </item>
+           <item row="4" column="2">
+            <widget class="QLabel" name="lblThresholdArrow">
+             <property name="text">
+              <string>鈫?</string>
+             </property>
+             <property name="alignment">
+              <set>Qt::AlignCenter</set>
+             </property>
+            </widget>
+           </item>
+           <item row="4" column="3">
+            <widget class="QLineEdit" name="editThresholdHigh">
+             <property name="text">
+              <string>60</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <spacer name="spacerLeftPanel">
+          <property name="orientation">
+           <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeType">
+           <enum>QSizePolicy::Minimum</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>12</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item>
+         <widget class="QGroupBox" name="grpPoolStatus">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Preferred" vsizetype="Fixed">
+            <horstretch>0</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="minimumSize">
+           <size>
+            <width>380</width>
+            <height>120</height>
+           </size>
+          </property>
+          <property name="title">
+           <string/>
+          </property>
+          <layout class="QVBoxLayout" name="layoutStatus">
+           <item>
+            <layout class="QHBoxLayout" name="layoutCurrentStatus">
+             <item>
+              <widget class="QLabel" name="lblCurrentPoolStatus">
+               <property name="text">
+                <string>褰撳墠鐔旀睜鐘舵€?</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QFrame" name="frameCurrentStatusLamp">
+               <property name="minimumSize">
+                <size>
+                 <width>48</width>
+                 <height>48</height>
+                </size>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>48</width>
+                 <height>48</height>
+                </size>
+               </property>
+               <property name="frameShape">
+                <enum>QFrame::NoFrame</enum>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="spacerStatusLine">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>240</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="layoutStatusLegend">
+             <item>
+              <widget class="QFrame" name="frameLegendGood">
+               <property name="minimumSize">
+                <size>
+                 <width>20</width>
+                 <height>20</height>
+                </size>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>20</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="lblLegendGood">
+               <property name="text">
+                <string>寰堝ソ</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="spacerLegend1">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>50</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QFrame" name="frameLegendWarning">
+               <property name="minimumSize">
+                <size>
+                 <width>20</width>
+                 <height>20</height>
+                </size>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>20</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="lblLegendWarning">
+               <property name="text">
+                <string>璀﹀憡</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="spacerLegend2">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>50</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QFrame" name="frameLegendNg">
+               <property name="minimumSize">
+                <size>
+                 <width>20</width>
+                 <height>20</height>
+                </size>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>20</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="lblLegendNg">
+               <property name="text">
+                <string>NG</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <widget class="QFrame" name="frameVideoPanel">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+          <horstretch>1</horstretch>
+          <verstretch>1</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="minimumSize">
+         <size>
+          <width>780</width>
+          <height>460</height>
+         </size>
+        </property>
+        <layout class="QVBoxLayout" name="layoutVideoPanel">
+         <property name="leftMargin">
+          <number>0</number>
+         </property>
+         <property name="topMargin">
+          <number>0</number>
+         </property>
+         <property name="rightMargin">
+          <number>0</number>
+         </property>
+         <property name="bottomMargin">
+          <number>0</number>
+         </property>
+         <item>
+          <widget class="QLabel" name="lblVideoCanvas">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+             <horstretch>1</horstretch>
+             <verstretch>1</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="minimumSize">
+            <size>
+             <width>320</width>
+             <height>240</height>
+            </size>
+           </property>
+           <property name="text">
+            <string>Status: IDLE</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+           </property>
+           <property name="margin">
+            <number>16</number>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QGroupBox" name="grpWeldDeviation">
+      <property name="title">
+       <string>鐒婄紳鍋忓樊</string>
+      </property>
+      <layout class="QGridLayout" name="layoutDeviationGrid">
+       <property name="leftMargin">
+        <number>16</number>
+       </property>
+       <property name="topMargin">
+        <number>26</number>
+       </property>
+       <property name="rightMargin">
+        <number>16</number>
+       </property>
+       <property name="bottomMargin">
+        <number>16</number>
+       </property>
+       <property name="horizontalSpacing">
+        <number>12</number>
+       </property>
+       <property name="verticalSpacing">
+        <number>10</number>
+       </property>
+       <item row="0" column="0">
+        <widget class="QLabel" name="lblWeldCenter">
+         <property name="text">
+          <string>鐒婄紳涓績浣嶇疆:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="editWeldCenterValue">
+         <property name="minimumSize">
+          <size>
+           <width>220</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="readOnly">
+          <bool>true</bool>
+         </property>
+         <property name="text">
+          <string>433</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="2">
+        <widget class="QLabel" name="lblPoolCenter">
+         <property name="text">
+          <string>鐔旀睜涓績浣嶇疆:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="3">
+        <widget class="QLineEdit" name="editPoolCenterValue">
+         <property name="minimumSize">
+          <size>
+           <width>220</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="readOnly">
+          <bool>true</bool>
+         </property>
+         <property name="text">
+          <string>431</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="4">
+        <widget class="QLabel" name="lblDeviation">
+         <property name="text">
+          <string>鍋忓樊鍊?</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="5">
+        <widget class="QLineEdit" name="editDeviationValue">
+         <property name="minimumSize">
+          <size>
+           <width>220</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="readOnly">
+          <bool>true</bool>
+         </property>
+         <property name="text">
+          <string>2.00</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="layoutBottomActions">
+      <property name="spacing">
+       <number>16</number>
+      </property>
+      <item>
+       <widget class="QPushButton" name="btnCameraCalibration">
+        <property name="text">
+         <string>鐩告満鏍囧畾</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="spacerBottomLeft">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+           <width>320</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QLabel" name="lblWeldMode">
+        <property name="text">
+         <string>鐒婃帴鏂瑰紡</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QComboBox" name="comboWeldMode">
+         <property name="minimumSize">
+          <size>
+           <width>150</width>
+           <height>0</height>
+          </size>
+         </property>
+        <item>
+         <property name="text">
+          <string>婵€鍏夌剨</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>婵€鍏夌啍瑕?</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>鐢靛姬鐒?</string>
+         </property>
+        </item>
+        </widget>
+       </item>
+       <item>
+        <spacer name="spacerBottomRight">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+           <width>320</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnSaveResult">
+        <property name="text">
+         <string>淇濆瓨缁撴灉</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menuBar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1600</width>
+     <height>26</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuFile">
+    <property name="title">
+     <string>鏂囦欢(&amp;F)</string>
+    </property>
+    <addaction name="actionOpenSource"/>
+    <addaction name="actionSaveResult"/>
+    <addaction name="separator"/>
+    <addaction name="actionExit"/>
+   </widget>
+   <widget class="QMenu" name="menuConfig">
+    <property name="title">
+     <string>閰嶇疆(&amp;C)</string>
+    </property>
+    <addaction name="actionCameraConfig"/>
+    <addaction name="actionCalibrationConfig"/>
+    <addaction name="actionRecipeConfig"/>
+   </widget>
+   <addaction name="menuFile"/>
+   <addaction name="menuConfig"/>
+  </widget>
+  <widget class="QStatusBar" name="statusBar"/>
+  <action name="actionOpenSource">
+   <property name="text">
+    <string>鎵撳紑婧?</string>
+   </property>
+  </action>
+  <action name="actionSaveResult">
+   <property name="text">
+    <string>淇濆瓨缁撴灉</string>
+   </property>
+  </action>
+  <action name="actionExit">
+   <property name="text">
+    <string>閫€鍑?</string>
+   </property>
+  </action>
+  <action name="actionCameraConfig">
+   <property name="text">
+    <string>鐩告満閰嶇疆</string>
+   </property>
+  </action>
+  <action name="actionCalibrationConfig">
+   <property name="text">
+    <string>鏍囧畾閰嶇疆</string>
+   </property>
+  </action>
+  <action name="actionRecipeConfig">
+   <property name="text">
+    <string>宸ヨ壓閰嶆柟</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
+

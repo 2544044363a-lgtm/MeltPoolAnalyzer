@@ -1,0 +1,21 @@
+{
+  "camera": {
+    "driver": "opencv",
+    "device_id": 0,
+    "resolution": [
+      2448,
+      2048
+    ],
+    "fps": 30,
+    "exposure_us": 500,
+    "gain": 0.0,
+    "gamma": 1.0,
+    "trigger_mode": "continuous",
+    "auto_exposure": false
+  },
+  "reconnect": {
+    "max_retries": 3,
+    "retry_interval_s": 2.0,
+    "backoff_multiplier": 2.0
+  }
+}

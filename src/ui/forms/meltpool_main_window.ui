@@ -1,0 +1,724 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MeltPoolMainWindow</class>
+ <widget class="QMainWindow" name="MeltPoolMainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1450</width>
+    <height>980</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>熔池智能测量与分析系统</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow, QWidget {
+  background-color: #eeeeee;
+  color: #111111;
+  font-family: &quot;Microsoft YaHei&quot;, &quot;SimSun&quot;;
+  font-size: 16px;
+}
+QMenuBar {
+  background: #f6f6f6;
+  border-bottom: 1px solid #d4d4d4;
+}
+QPushButton {
+  min-height: 42px;
+  border: 1px solid #b9b9b9;
+  border-radius: 4px;
+  background: #f8f8f8;
+  font-size: 22px;
+  font-weight: 700;
+  padding: 4px 20px;
+}
+QPushButton:hover {
+  background: #ffffff;
+  border-color: #8d8d8d;
+}
+QGroupBox {
+  border: 1px solid #a8a8a8;
+  border-radius: 6px;
+  margin-top: 14px;
+  background: #d9d9d9;
+  font-size: 20px;
+  font-weight: 700;
+}
+QGroupBox::title {
+  subcontrol-origin: margin;
+  left: 10px;
+  padding: 0 4px;
+}
+QLineEdit {
+  background: #ffffff;
+  border: 1px solid #e1e1e1;
+  border-radius: 4px;
+  font-size: 24px;
+  font-weight: 800;
+  min-height: 36px;
+  padding-left: 4px;
+}
+QLabel#lblVideo {
+  background: #060606;
+  color: #1cff24;
+  border: 8px solid #050505;
+  font-size: 28px;
+}
+QLabel#lblTitle {
+  font-family: &quot;KaiTi&quot;, &quot;STKaiti&quot;, &quot;SimSun&quot;;
+  font-size: 38px;
+  letter-spacing: 0px;
+}
+QFrame#lampCurrentStatus {
+  border-radius: 24px;
+  background: #008a00;
+  border: 1px solid #0f5c0f;
+}
+QFrame#legendGood {
+  border-radius: 10px;
+  background: #008a00;
+}
+QFrame#legendWarning {
+  border-radius: 10px;
+  background: #ffe800;
+}
+QFrame#legendNg {
+  border-radius: 10px;
+  background: #ff2300;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="mainLayout">
+    <property name="spacing">
+     <number>10</number>
+    </property>
+    <property name="leftMargin">
+     <number>24</number>
+    </property>
+    <property name="topMargin">
+     <number>10</number>
+    </property>
+    <property name="rightMargin">
+     <number>24</number>
+    </property>
+    <property name="bottomMargin">
+     <number>12</number>
+    </property>
+    <item>
+     <widget class="QLabel" name="lblTitle">
+      <property name="text">
+       <string>熔 池 智 能 测 量 与 分 析 系 统</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="topButtonLayout">
+      <property name="spacing">
+       <number>68</number>
+      </property>
+      <item>
+       <spacer name="topLeftSpacer">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>120</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnOpenCamera">
+        <property name="text">
+         <string>🔗 打开相机</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnStartDetection">
+        <property name="text">
+         <string>▶ 开始检测</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnStopDetection">
+        <property name="text">
+         <string>⏸ 结束检测</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnCloseCamera">
+        <property name="text">
+         <string>■ 关闭相机</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="topRightSpacer">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>120</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="bodyLayout">
+      <property name="spacing">
+       <number>14</number>
+      </property>
+      <item>
+       <layout class="QVBoxLayout" name="leftPanelLayout">
+        <property name="spacing">
+         <number>12</number>
+        </property>
+        <item>
+         <widget class="QGroupBox" name="grpMeasurement">
+          <property name="minimumSize">
+           <size>
+            <width>500</width>
+            <height>280</height>
+           </size>
+          </property>
+          <property name="title">
+           <string>熔池测量</string>
+          </property>
+          <layout class="QGridLayout" name="measurementGrid">
+           <property name="leftMargin">
+            <number>14</number>
+           </property>
+           <property name="topMargin">
+            <number>28</number>
+           </property>
+           <property name="rightMargin">
+            <number>14</number>
+           </property>
+           <property name="bottomMargin">
+            <number>16</number>
+           </property>
+           <property name="horizontalSpacing">
+            <number>8</number>
+           </property>
+           <property name="verticalSpacing">
+            <number>12</number>
+           </property>
+           <item row="0" column="0">
+            <widget class="QLabel" name="lblWidthSetTitle">
+             <property name="text">
+              <string>宽度设定值</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="1">
+            <widget class="QLineEdit" name="editWidthSet">
+             <property name="text">
+              <string>1.2</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="2">
+            <widget class="QLabel" name="lblWidthCurrentTitle">
+             <property name="text">
+              <string>当前值</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="3">
+            <widget class="QLineEdit" name="editWidthCurrent">
+             <property name="readOnly">
+              <bool>true</bool>
+             </property>
+             <property name="text">
+              <string>--</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QLabel" name="lblHeightSetTitle">
+             <property name="text">
+              <string>高度设定值</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QLineEdit" name="editHeightSet">
+             <property name="text">
+              <string>2.4</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="2">
+            <widget class="QLabel" name="lblHeightCurrentTitle">
+             <property name="text">
+              <string>当前值</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="3">
+            <widget class="QLineEdit" name="editHeightCurrent">
+             <property name="readOnly">
+              <bool>true</bool>
+             </property>
+             <property name="text">
+              <string>--</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="0">
+            <widget class="QLabel" name="lblAreaSetTitle">
+             <property name="text">
+              <string>面积设定值</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="1">
+            <widget class="QLineEdit" name="editAreaSet">
+             <property name="text">
+              <string>2.3</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="2">
+            <widget class="QLabel" name="lblAreaCurrentTitle">
+             <property name="text">
+              <string>当前值</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="3">
+            <widget class="QLineEdit" name="editAreaCurrent">
+             <property name="readOnly">
+              <bool>true</bool>
+             </property>
+             <property name="text">
+              <string>--</string>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="0" colspan="4">
+            <widget class="QLabel" name="lblThresholdTitle">
+             <property name="text">
+              <string>基准阈值设定(%)</string>
+             </property>
+            </widget>
+           </item>
+           <item row="4" column="0" colspan="2">
+            <widget class="QLineEdit" name="editThresholdLow">
+             <property name="text">
+              <string>40</string>
+             </property>
+            </widget>
+           </item>
+           <item row="4" column="2">
+            <widget class="QLabel" name="lblThresholdArrow">
+             <property name="text">
+              <string>→</string>
+             </property>
+             <property name="alignment">
+              <set>Qt::AlignCenter</set>
+             </property>
+            </widget>
+           </item>
+           <item row="4" column="3">
+            <widget class="QLineEdit" name="editThresholdHigh">
+             <property name="text">
+              <string>60</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <spacer name="leftMiddleSpacer">
+          <property name="orientation">
+           <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>190</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item>
+         <widget class="QGroupBox" name="grpStatus">
+          <property name="minimumSize">
+           <size>
+            <width>500</width>
+            <height>150</height>
+           </size>
+          </property>
+          <property name="title">
+           <string/>
+          </property>
+          <layout class="QVBoxLayout" name="statusLayout">
+           <item>
+            <layout class="QHBoxLayout" name="currentStatusLayout">
+             <item>
+              <widget class="QLabel" name="lblCurrentStatusTitle">
+               <property name="text">
+                <string>当前熔池状态:</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QFrame" name="lampCurrentStatus">
+               <property name="minimumSize">
+                <size>
+                 <width>48</width>
+                 <height>48</height>
+                </size>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>48</width>
+                 <height>48</height>
+                </size>
+               </property>
+               <property name="frameShape">
+                <enum>QFrame::NoFrame</enum>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="statusSpacer">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>260</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="legendLayout">
+             <item>
+              <widget class="QFrame" name="legendGood">
+               <property name="minimumSize">
+                <size>
+                 <width>20</width>
+                 <height>20</height>
+                </size>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>20</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="lblGoodLegend">
+               <property name="text">
+                <string>很好</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="legendSpacer1">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>50</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QFrame" name="legendWarning">
+               <property name="minimumSize">
+                <size>
+                 <width>20</width>
+                 <height>20</height>
+                </size>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>20</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="lblWarningLegend">
+               <property name="text">
+                <string>合格</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="legendSpacer2">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>50</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QFrame" name="legendNg">
+               <property name="minimumSize">
+                <size>
+                 <width>20</width>
+                 <height>20</height>
+                </size>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>20</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="lblNgLegend">
+               <property name="text">
+                <string>NG</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <widget class="QLabel" name="lblVideo">
+        <property name="minimumSize">
+         <size>
+          <width>900</width>
+          <height>620</height>
+         </size>
+        </property>
+        <property name="text">
+         <string>Status: IDLE</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QGroupBox" name="grpDeviation">
+      <property name="title">
+       <string>焊缝偏差</string>
+      </property>
+      <layout class="QGridLayout" name="deviationGrid">
+       <item row="0" column="0">
+        <widget class="QLabel" name="lblWeldCenterTitle">
+         <property name="text">
+          <string>焊缝中心位置:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="editWeldCenter">
+         <property name="readOnly">
+          <bool>true</bool>
+         </property>
+         <property name="text">
+          <string>--</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="2">
+        <widget class="QLabel" name="lblPoolCenterTitle">
+         <property name="text">
+          <string>熔池中心位置:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="3">
+        <widget class="QLineEdit" name="editPoolCenter">
+         <property name="readOnly">
+          <bool>true</bool>
+         </property>
+         <property name="text">
+          <string>--</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="4">
+        <widget class="QLabel" name="lblDeviationTitle">
+         <property name="text">
+          <string>偏差值:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="5">
+        <widget class="QLineEdit" name="editDeviation">
+         <property name="readOnly">
+          <bool>true</bool>
+         </property>
+         <property name="text">
+          <string>--</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="bottomLayout">
+      <item>
+       <widget class="QPushButton" name="btnCameraCalibration">
+        <property name="text">
+         <string>⚙ 相机标定</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="bottomSpacer1">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>500</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QLabel" name="lblWeldModeTitle">
+        <property name="text">
+         <string>焊接方式</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QComboBox" name="comboWeldMode">
+        <item>
+         <property name="text">
+          <string>激光焊</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>激光熔覆</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>电弧焊</string>
+         </property>
+        </item>
+       </widget>
+      </item>
+      <item>
+       <spacer name="bottomSpacer2">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>250</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnSaveResult">
+        <property name="text">
+         <string>⇩ 保存结果</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1450</width>
+     <height>26</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuFile">
+    <property name="title">
+     <string>文件(&amp;F)</string>
+    </property>
+    <addaction name="actionOpenSource"/>
+    <addaction name="actionSaveResult"/>
+    <addaction name="separator"/>
+    <addaction name="actionExit"/>
+   </widget>
+   <widget class="QMenu" name="menuConfig">
+    <property name="title">
+     <string>配置(&amp;C)</string>
+    </property>
+    <addaction name="actionCameraConfig"/>
+    <addaction name="actionCalibrationConfig"/>
+   </widget>
+   <addaction name="menuFile"/>
+   <addaction name="menuConfig"/>
+  </widget>
+  <action name="actionOpenSource">
+   <property name="text">
+    <string>打开源</string>
+   </property>
+  </action>
+  <action name="actionSaveResult">
+   <property name="text">
+    <string>保存结果</string>
+   </property>
+  </action>
+  <action name="actionExit">
+   <property name="text">
+    <string>退出</string>
+   </property>
+  </action>
+  <action name="actionCameraConfig">
+   <property name="text">
+    <string>相机配置</string>
+   </property>
+  </action>
+  <action name="actionCalibrationConfig">
+   <property name="text">
+    <string>标定配置</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

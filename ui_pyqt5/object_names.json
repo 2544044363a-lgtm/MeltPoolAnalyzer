@@ -1,0 +1,93 @@
+{
+  "required": {
+    "QMainWindow": [
+      "MainWindow"
+    ],
+    "QMenuBar": [
+      "menuBar"
+    ],
+    "QMenu": [
+      "menuFile",
+      "menuConfig"
+    ],
+    "QAction": [
+      "actionOpenSource",
+      "actionSaveResult",
+      "actionExit",
+      "actionCameraConfig",
+      "actionCalibrationConfig",
+      "actionRecipeConfig"
+    ],
+    "QWidget": [
+      "centralWidget"
+    ],
+    "QLabel": [
+      "lblTitle",
+      "lblVideoCanvas",
+      "lblWidthSet",
+      "lblWidthCurrent",
+      "lblHeightSet",
+      "lblHeightCurrent",
+      "lblAreaSet",
+      "lblAreaCurrent",
+      "lblThresholdTitle",
+      "lblThresholdArrow",
+      "lblCurrentPoolStatus",
+      "lblLegendGood",
+      "lblLegendWarning",
+      "lblLegendNg",
+      "lblWeldMode"
+    ],
+    "QPushButton": [
+      "btnOpenCamera",
+      "btnStartDetect",
+      "btnStopDetect",
+      "btnCloseCamera",
+      "btnCameraCalibration",
+      "btnSaveResult"
+    ],
+    "QLineEdit": [
+      "editWidthSet",
+      "editWidthCurrent",
+      "editHeightSet",
+      "editHeightCurrent",
+      "editAreaSet",
+      "editAreaCurrent",
+      "editThresholdLow",
+      "editThresholdHigh"
+    ],
+    "QGroupBox": [
+      "grpMeltPoolMeasure",
+      "grpPoolStatus"
+    ],
+    "QFrame": [
+      "frameVideoPanel",
+      "frameCurrentStatusLamp",
+      "frameLegendGood",
+      "frameLegendWarning",
+      "frameLegendNg"
+    ],
+    "QComboBox": [
+      "comboWeldMode"
+    ],
+    "QStatusBar": [
+      "statusBar"
+    ]
+  },
+  "prefix_rules": {
+    "QLabel": "lbl",
+    "QPushButton": "btn",
+    "QLineEdit": "edit",
+    "QGroupBox": "grp",
+    "QFrame": "frame",
+    "QComboBox": "combo",
+    "QMenu": "menu",
+    "QAction": "action"
+  },
+  "allowed_exceptions": [
+    "MainWindow",
+    "centralWidget",
+    "menuBar",
+    "statusBar"
+  ]
+}

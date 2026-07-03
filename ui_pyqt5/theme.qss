@@ -1,0 +1,591 @@
+/* ==========================================================================
+   MeltPoolAnalyzer 工业浅色主题
+
+   Design principles:
+   - Light grey base reduces eye strain during 8h+ shifts
+   - High-contrast measurement values for at-a-glance reading
+   - Industry-standard status colours (green/yellow/red)
+   - Touch-friendly hit targets (>=42px)
+   - Consistent 4px border-radius throughout
+   ========================================================================== */
+
+/* ---- Global ------------------------------------------------------------ */
+
+QMainWindow,
+QWidget {
+  background-color: #e8eaec;
+  color: #101820;
+  font-family: "Microsoft YaHei", "Segoe UI", "SimSun", sans-serif;
+  font-size: 14px;
+}
+
+/* ---- Menu Bar ---------------------------------------------------------- */
+
+QMenuBar {
+  background-color: #f4f5f6;
+  border-bottom: 1px solid #d0d5d9;
+  padding: 2px 6px;
+  font-size: 13px;
+}
+
+QMenuBar::item {
+  padding: 5px 12px;
+  border-radius: 3px;
+}
+
+QMenuBar::item:selected {
+  background-color: #dde3e8;
+}
+
+QMenu {
+  background-color: #ffffff;
+  border: 1px solid #bcc3c9;
+  border-radius: 4px;
+  padding: 4px 0;
+}
+
+QMenu::item {
+  padding: 7px 32px 7px 16px;
+  font-size: 13px;
+}
+
+QMenu::item:selected {
+  background-color: #dde3e8;
+}
+
+QMenu::separator {
+  height: 1px;
+  background-color: #dde3e8;
+  margin: 4px 12px;
+}
+
+/* ---- Status Bar -------------------------------------------------------- */
+
+QStatusBar {
+  background-color: #f4f5f6;
+  border-top: 1px solid #d0d5d9;
+  padding: 2px 8px;
+  font-size: 12px;
+  color: #5a636a;
+}
+
+QStatusBar QLabel {
+  background: transparent;
+  font-size: 12px;
+  color: #5a636a;
+  padding: 0 12px;
+}
+
+QStatusBar QLabel#statusConnection {
+  font-weight: bold;
+  color: #101820;
+}
+
+/* ---- Title ------------------------------------------------------------- */
+
+QLabel#lblTitle {
+  font-family: "KaiTi", "STKaiti", "SimSun", serif;
+  font-size: 36px;
+  font-weight: normal;
+  color: #0d1116;
+  padding: 4px 0;
+}
+
+/* ---- Group Boxes ------------------------------------------------------- */
+
+QGroupBox {
+  background-color: #f2f4f5;
+  border: 1px solid #c4ccd2;
+  border-radius: 6px;
+  margin-top: 14px;
+  padding: 18px 12px 12px 12px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a242d;
+}
+
+QGroupBox::title {
+  subcontrol-origin: margin;
+  subcontrol-position: top left;
+  left: 12px;
+  padding: 0 8px;
+  color: #1a242d;
+}
+
+/* Measurement group */
+QGroupBox#grpMeltPoolMeasure {
+  background-color: #f4f6f7;
+  border-color: #b8c1c8;
+}
+
+/* Status group slightly transparent title bar look */
+QGroupBox#grpPoolStatus {
+  background-color: #f6f7f8;
+  border-color: #cdd3d8;
+  padding-top: 10px;
+}
+
+/* ---- Labels ------------------------------------------------------------ */
+
+QLabel {
+  background: transparent;
+  color: #101820;
+}
+
+/* Section header labels */
+QLabel#lblWidthSet,
+QLabel#lblHeightSet,
+QLabel#lblAreaSet {
+  font-size: 14px;
+  color: #3a444d;
+}
+
+QLabel#lblWidthCurrent,
+QLabel#lblHeightCurrent,
+QLabel#lblAreaCurrent {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0d1116;
+}
+
+/* Threshold section */
+QLabel#lblThresholdTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a242d;
+  padding-top: 6px;
+}
+
+QLabel#lblThresholdArrow {
+  font-size: 20px;
+  font-weight: bold;
+  color: #5a636a;
+}
+
+/* Status label */
+QLabel#lblCurrentPoolStatus {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a242d;
+}
+
+/* Legend labels */
+QLabel#lblLegendGood,
+QLabel#lblLegendWarning,
+QLabel#lblLegendNg {
+  font-size: 13px;
+  color: #4a535b;
+}
+
+/* Weld mode label */
+QLabel#lblWeldMode {
+  font-size: 15px;
+  font-weight: 600;
+  color: #3a444d;
+}
+
+/* ---- Push Buttons Main Action Row ----------------------------------- */
+
+QPushButton {
+  background-color: #f8f9fa;
+  border: 1px solid #b4bcc3;
+  border-radius: 4px;
+  min-height: 42px;
+  padding: 6px 28px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #101820;
+}
+
+QPushButton:hover {
+  background-color: #ffffff;
+  border-color: #6f7c85;
+}
+
+QPushButton:pressed {
+  background-color: #dde3e8;
+  border-color: #5a636a;
+}
+
+QPushButton:disabled {
+  color: #8a939b;
+  background-color: #e3e6e8;
+  border-color: #cdd3d8;
+}
+
+/* OpenCamera primary / setup action */
+QPushButton#btnOpenCamera {
+  background-color: #e8edf2;
+  border-color: #8b9aa8;
+  color: #1a242d;
+}
+
+QPushButton#btnOpenCamera:hover {
+  background-color: #f0f4f8;
+  border-color: #5a738a;
+}
+
+/* StartDetect go action (subtle green tint) */
+QPushButton#btnStartDetect {
+  background-color: #e8f0ec;
+  border-color: #8faaa0;
+  color: #0d2a1b;
+}
+
+QPushButton#btnStartDetect:hover {
+  background-color: #f0f8f4;
+  border-color: #5a8a6a;
+}
+
+/* StopDetect stop action (subtle red tint) */
+QPushButton#btnStopDetect {
+  background-color: #f2eaea;
+  border-color: #ba9a9a;
+  color: #2a0d0d;
+}
+
+QPushButton#btnStopDetect:hover {
+  background-color: #faf0f0;
+  border-color: #9a5a5a;
+}
+
+/* CloseCamera destructive / disconnect */
+QPushButton#btnCloseCamera {
+  background-color: #eeeded;
+  border-color: #b0a8a8;
+  color: #2a1a1a;
+}
+
+QPushButton#btnCloseCamera:hover {
+  background-color: #f5f0f0;
+  border-color: #8a6a6a;
+}
+
+/* Bottom action buttons */
+QPushButton#btnCameraCalibration {
+  background-color: #f4f5f6;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 6px 20px;
+}
+
+QPushButton#btnCameraCalibration:hover {
+  background-color: #ffffff;
+  border-color: #6f7c85;
+}
+
+QPushButton#btnSaveResult {
+  background-color: #eaf0ee;
+  border-color: #8faaa0;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 6px 20px;
+}
+
+QPushButton#btnSaveResult:hover {
+  background-color: #f2f8f6;
+  border-color: #5a8a6a;
+}
+
+/* ---- Line Edits -------------------------------------------------------- */
+
+QLineEdit {
+  background-color: #ffffff;
+  border: 1px solid #c8d0d7;
+  border-radius: 4px;
+  min-height: 36px;
+  padding: 2px 8px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #050607;
+  selection-background-color: #2d7dd2;
+  selection-color: #ffffff;
+}
+
+QLineEdit:focus {
+  border-color: #5a8ab5;
+}
+
+/* Set-value inputs editable, slightly different bg to hint interactivity */
+QLineEdit#editWidthSet,
+QLineEdit#editHeightSet,
+QLineEdit#editAreaSet {
+  background-color: #fafbfc;
+  font-size: 20px;
+}
+
+QLineEdit#editWidthSet:focus,
+QLineEdit#editHeightSet:focus,
+QLineEdit#editAreaSet:focus {
+  background-color: #ffffff;
+  border-color: #4a8ab5;
+}
+
+/* Current-value displays read-only, clean white */
+QLineEdit[readOnly="true"] {
+  background-color: #ffffff;
+  border-color: #dde2e6;
+  color: #010304;
+}
+
+/* Threshold inputs */
+QLineEdit#editThresholdLow,
+QLineEdit#editThresholdHigh {
+  font-size: 18px;
+  min-width: 80px;
+}
+
+/* ---- Combo Box --------------------------------------------------------- */
+
+QComboBox {
+  background-color: #f4f5f6;
+  border: 1px solid #b4bcc3;
+  border-radius: 4px;
+  min-height: 34px;
+  padding: 4px 44px 4px 10px;
+  font-size: 14px;
+  color: #101820;
+}
+
+QComboBox:hover {
+  border-color: #8a959e;
+}
+
+QComboBox::drop-down {
+  subcontrol-origin: padding;
+  subcontrol-position: top right;
+  width: 34px;
+  border-left: 1px solid #c8d0d7;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+  background-color: #eaecee;
+}
+
+QComboBox::down-arrow {
+  image: url("__CHEVRON_DOWN_SVG__");
+  width: 12px;
+  height: 12px;
+}
+
+QComboBox QAbstractItemView {
+  background-color: #ffffff;
+  border: 1px solid #bcc3c9;
+  border-radius: 3px;
+  padding: 4px 0;
+  selection-background-color: #dde3e8;
+  selection-color: #101820;
+  outline: none;
+}
+
+QComboBox#comboWeldMode {
+  min-width: 150px;
+}
+
+/* ---- Trend Panel ------------------------------------------------------- */
+
+QGroupBox#grpTrendPanel {
+  background-color: #ffffff;
+  border: 1px solid #dde1e6;
+  border-radius: 6px;
+  margin-top: 0px;
+  padding: 4px 10px 8px 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a242d;
+}
+
+QGroupBox#grpTrendPanel::title {
+  subcontrol-origin: margin;
+  subcontrol-position: top left;
+  left: 12px;
+  padding: 0 8px;
+  color: #1a242d;
+}
+
+/* ---- Video Area -------------------------------------------------------- */
+
+QGroupBox#grpVideoArea {
+  background-color: #ffffff;
+  border: 1px solid #dde1e6;
+  border-radius: 6px;
+  margin-top: 0px;
+  padding: 4px 10px 8px 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a242d;
+}
+
+QGroupBox#grpVideoArea::title {
+  subcontrol-origin: margin;
+  subcontrol-position: top left;
+  left: 12px;
+  padding: 0 8px;
+  color: #1a242d;
+}
+
+QFrame#frameVideoDisplay {
+  background-color: #0a0a0a;
+  border-radius: 4px;
+  border: none;
+}
+
+/* ---- Video Panel (legacy — hidden when multi-pool UI is active) -------- */
+
+QFrame#frameVideoPanel {
+  background-color: #020202;
+  border: 2px solid #0a0a0a;
+  border-radius: 2px;
+}
+
+QLabel#lblVideoCanvas {
+  background-color: #0a0a0a;
+  color: #4a5a4a;
+  font-family: "Consolas", "Courier New", "Microsoft YaHei", monospace;
+  font-size: 15px;
+  font-weight: 400;
+  padding: 8px;
+}
+
+/* ---- Status Lamps ------------------------------------------------------ */
+
+QFrame#frameCurrentStatusLamp {
+  background-color: #008a00;
+  border-radius: 24px;
+  border: 2px solid #1a1a1a;
+}
+
+QFrame#frameCurrentStatusLamp[status="GOOD"] {
+  background-color: #00a010;
+}
+
+QFrame#frameCurrentStatusLamp[status="WARNING"] {
+  background-color: #ffe600;
+}
+
+QFrame#frameCurrentStatusLamp[status="NG"] {
+  background-color: #ff2500;
+}
+
+QFrame#frameCurrentStatusLamp[status="IDLE"] {
+  background-color: #8c959c;
+}
+
+/* Legend dots */
+QFrame#frameLegendGood {
+  background-color: #008a00;
+  border-radius: 10px;
+  border: 1px solid #006a00;
+}
+
+QFrame#frameLegendWarning {
+  background-color: #ffe600;
+  border-radius: 10px;
+  border: 1px solid #cca800;
+}
+
+QFrame#frameLegendNg {
+  background-color: #ff2500;
+  border-radius: 10px;
+  border: 1px solid #cc1a00;
+}
+
+/* ---- Scrollbars (global) ----------------------------------------------- */
+
+QScrollBar:horizontal {
+  background: #eef0f1;
+  height: 10px;
+}
+
+QScrollBar::handle:horizontal {
+  background: #bcc3c9;
+  border-radius: 4px;
+  min-width: 40px;
+}
+
+QScrollBar::handle:horizontal:hover {
+  background: #9aa3ab;
+}
+
+QScrollBar:vertical {
+  background: #eef0f1;
+  width: 10px;
+}
+
+QScrollBar::handle:vertical {
+  background: #bcc3c9;
+  border-radius: 4px;
+  min-height: 40px;
+}
+
+QScrollBar::handle:vertical:hover {
+  background: #9aa3ab;
+}
+
+QScrollBar::add-line,
+QScrollBar::sub-line {
+  width: 0;
+  height: 0;
+}
+
+/* ---- Pool Tables (right panel, below video) ----------------------------- */
+
+QGroupBox#熔池实时信息,
+QGroupBox#焊缝偏差 {
+  background-color: #ffffff;
+  border: 1px solid #dde1e6;
+  border-radius: 5px;
+  margin-top: 12px;
+  padding: 16px 8px 6px 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #1a242d;
+}
+
+QGroupBox#熔池实时信息::title,
+QGroupBox#焊缝偏差::title {
+  subcontrol-origin: margin;
+  subcontrol-position: top left;
+  left: 10px;
+  padding: 0 6px;
+  color: #1a242d;
+}
+
+QGroupBox#熔池实时信息 QTableWidget,
+QGroupBox#焊缝偏差 QTableWidget {
+  background-color: #ffffff;
+  border: none;
+  gridline-color: #eef1f3;
+  font-size: 12px;
+}
+
+QGroupBox#熔池实时信息 QTableWidget::item,
+QGroupBox#焊缝偏差 QTableWidget::item {
+  padding: 4px 6px;
+  color: #101820;
+}
+
+QGroupBox#熔池实时信息 QHeaderView::section,
+QGroupBox#焊缝偏差 QHeaderView::section {
+  background-color: #f8f9fa;
+  border: 1px solid #e8ebee;
+  padding: 4px 6px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #4a555e;
+}
+
+QGroupBox#熔池实时信息 QHeaderView::section:vertical,
+QGroupBox#焊缝偏差 QHeaderView::section:vertical {
+  color: #3a444d;
+}
+
+/* ---- Tooltips ---------------------------------------------------------- */
+
+QToolTip {
+  background-color: #2a3038;
+  color: #eef0f1;
+  border: 1px solid #4a535b;
+  border-radius: 3px;
+  padding: 4px 8px;
+  font-size: 12px;
+}

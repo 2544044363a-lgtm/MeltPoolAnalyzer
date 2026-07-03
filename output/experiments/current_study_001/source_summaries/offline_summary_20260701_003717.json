@@ -1,0 +1,12 @@
+{
+  "source": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\normal\\normal_02.mp4",
+  "processed_frames": 819,
+  "saved_records": 0,
+  "status_counts": {
+    "GOOD": 819
+  },
+  "database_path": "output\\experiments\\current_study_001\\experiment.db",
+  "overlay_dir": null,
+  "video_path": null,
+  "generated_at": "2026-07-01T00:37:17.064661+00:00"
+}

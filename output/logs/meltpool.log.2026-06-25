@@ -1,0 +1,41 @@
+2026-06-25 08:25:30,946 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 10:03:09,600 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 10:17:02,203 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 10:24:24,776 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 10:31:50,535 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 11:20:16,370 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 12:57:22,545 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 12:57:59,808 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 14:59:07,393 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 15:14:31,482 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 15:19:07,400 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 15:29:51,722 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 15:43:20,545 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 15:51:58,865 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 16:00:01,692 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 16:13:54,443 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 16:17:53,643 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 16:18:09,778 WARNING meltpool [PERF frame#146] last-30-frames avg/ max (ms): total=165.3/190.8  inference=106.7/163.6  db_insert_detection=4.8/7.0  db_insert_pool=2.8/5.7
+2026-06-25 16:18:14,658 WARNING meltpool [PERF frame#293] last-30-frames avg/ max (ms): total=161.0/185.5  inference=104.6/121.7  db_insert_detection=4.7/7.7  db_insert_pool=3.0/5.7
+2026-06-25 16:18:19,684 WARNING meltpool [PERF frame#443] last-30-frames avg/ max (ms): total=166.0/185.5  inference=107.5/127.0  db_insert_detection=4.6/7.0  db_insert_pool=3.0/6.0
+2026-06-25 16:18:24,327 WARNING meltpool [PERF frame#583] last-30-frames avg/ max (ms): total=153.4/189.6  inference=102.0/128.8  db_insert_detection=4.2/7.4  db_insert_pool=2.9/5.6
+2026-06-25 16:18:29,718 WARNING meltpool [PERF frame#744] last-30-frames avg/ max (ms): total=178.1/193.6  inference=115.8/134.3  db_insert_detection=4.6/6.8  db_insert_pool=3.1/5.7
+2026-06-25 16:18:34,995 WARNING meltpool [PERF frame#903] last-30-frames avg/ max (ms): total=174.3/197.1  inference=113.7/130.8  db_insert_detection=4.8/7.0  db_insert_pool=3.1/6.0
+2026-06-25 16:18:40,525 WARNING meltpool [PERF frame#1069] last-30-frames avg/ max (ms): total=182.9/207.5  inference=116.4/143.2  db_insert_detection=5.0/8.2  db_insert_pool=3.5/7.0
+2026-06-25 16:38:10,440 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 16:38:28,310 WARNING meltpool [PERF frame#135] last-30-frames avg/ max (ms): total=153.2/191.5  inference=105.2/166.8  db_insert_detection=4.3/7.6  db_insert_pool=2.5/4.8
+2026-06-25 16:38:33,691 WARNING meltpool [PERF frame#297] last-30-frames avg/ max (ms): total=178.0/189.2  inference=119.0/133.0  db_insert_detection=4.6/7.9  db_insert_pool=3.2/7.3
+2026-06-25 16:38:38,559 WARNING meltpool [PERF frame#443] last-30-frames avg/ max (ms): total=161.2/185.1  inference=109.0/123.8  db_insert_detection=4.6/10.0  db_insert_pool=2.7/4.4
+2026-06-25 16:38:44,056 WARNING meltpool [PERF frame#607] last-30-frames avg/ max (ms): total=181.9/204.2  inference=124.7/146.0  db_insert_detection=4.7/6.1  db_insert_pool=3.1/4.5
+2026-06-25 16:38:49,106 WARNING meltpool [PERF frame#759] last-30-frames avg/ max (ms): total=167.2/196.5  inference=116.4/139.7  db_insert_detection=4.4/6.8  db_insert_pool=2.6/4.1
+2026-06-25 16:38:54,606 WARNING meltpool [PERF frame#923] last-30-frames avg/ max (ms): total=182.0/201.7  inference=124.8/141.3  db_insert_detection=4.5/5.2  db_insert_pool=3.0/5.4
+2026-06-25 16:40:24,831 WARNING meltpool [PERF frame#191] last-30-frames avg/ max (ms): total=215.8/255.6  inference=148.2/179.1  db_insert_detection=5.7/12.4  db_insert_pool=3.5/8.2
+2026-06-25 16:47:52,042 WARNING meltpool [PERF frame#149] last-30-frames avg/ max (ms): total=168.5/189.2  inference=116.1/131.2  db_insert_detection=4.7/8.5  db_insert_pool=2.6/5.9
+2026-06-25 16:47:57,481 WARNING meltpool [PERF frame#313] last-30-frames avg/ max (ms): total=179.9/195.9  inference=124.3/134.7  db_insert_detection=4.4/5.7  db_insert_pool=3.0/4.9
+2026-06-25 16:48:02,601 WARNING meltpool [PERF frame#466] last-30-frames avg/ max (ms): total=169.5/197.6  inference=113.9/137.2  db_insert_detection=4.6/6.6  db_insert_pool=3.0/7.5
+2026-06-25 16:48:07,486 WARNING meltpool [PERF frame#613] last-30-frames avg/ max (ms): total=161.7/190.9  inference=109.4/123.9  db_insert_detection=4.4/7.6  db_insert_pool=3.0/6.8
+2026-06-25 16:48:13,072 WARNING meltpool [PERF frame#780] last-30-frames avg/ max (ms): total=185.0/203.1  inference=126.8/145.8  db_insert_detection=4.6/7.1  db_insert_pool=3.0/4.4
+2026-06-25 16:48:18,309 WARNING meltpool [PERF frame#937] last-30-frames avg/ max (ms): total=173.2/192.3  inference=120.6/138.4  db_insert_detection=4.3/6.4  db_insert_pool=3.2/8.5
+2026-06-25 16:56:29,842 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 17:02:50,167 INFO meltpool Starting Melt Pool Analyzer v0.1.0
+2026-06-25 17:05:32,180 INFO meltpool Starting Melt Pool Analyzer v0.1.0

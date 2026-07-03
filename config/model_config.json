@@ -1,0 +1,19 @@
+{
+  "model_path": "models/best.pt",
+  "model_version": "meltpool-seg-best-v1.0.0",
+  "input_size": [
+    640,
+    640
+  ],
+  "confidence_threshold": 0.15,
+  "iou_threshold": 0.45,
+  "device": "auto",
+  "backend": "onnx",
+  "class_names": [
+    "melt_pool"
+  ],
+  "min_mask_area": 20,
+  "use_onnx": true,
+  "onnx_path": "models/best.onnx",
+  "tensorrt_path": "models/yolov8nD.engine"
+}

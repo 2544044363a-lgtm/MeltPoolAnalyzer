@@ -1,0 +1,4 @@
+# Optional production inference backends.
+# Install only on machines that need real model inference.
+onnxruntime>=1.18,<2
+ultralytics>=8.3,<9

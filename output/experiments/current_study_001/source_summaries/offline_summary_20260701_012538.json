@@ -1,0 +1,13 @@
+{
+  "source": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\current_down\\down_05.mp4",
+  "processed_frames": 793,
+  "saved_records": 0,
+  "status_counts": {
+    "GOOD": 714,
+    "WARNING": 79
+  },
+  "database_path": "output\\experiments\\current_study_001\\experiment.db",
+  "overlay_dir": null,
+  "video_path": null,
+  "generated_at": "2026-07-01T01:25:38.011192+00:00"
+}

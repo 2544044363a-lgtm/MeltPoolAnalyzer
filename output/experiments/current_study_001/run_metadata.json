@@ -1,0 +1,112 @@
+{
+  "experiment_id": "current_study_001",
+  "generated_at": "2026-07-01T01:25:45.295209+00:00",
+  "software_version": "0.1.0",
+  "output_dir": "D:\\program\\MeltPoolAnalyzer\\output\\experiments\\current_study_001",
+  "configuration": {
+    "states": {
+      "normal": {
+        "label": "正常电流",
+        "source_dir": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\normal"
+      },
+      "current_up": {
+        "label": "电流增加",
+        "source_dir": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\current_up"
+      },
+      "current_down": {
+        "label": "电流减少",
+        "source_dir": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\current_down"
+      }
+    },
+    "analysis": {
+      "sample_fps": null,
+      "stable_start_s": 0.0,
+      "stable_end_s": null,
+      "window_size_frames": 30
+    }
+  },
+  "input_videos": [
+    {
+      "state": "normal",
+      "video_id": "normal_01",
+      "path": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\normal\\normal_01.mp4"
+    },
+    {
+      "state": "normal",
+      "video_id": "normal_02",
+      "path": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\normal\\normal_02.mp4"
+    },
+    {
+      "state": "normal",
+      "video_id": "normal_03",
+      "path": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\normal\\normal_03.mp4"
+    },
+    {
+      "state": "normal",
+      "video_id": "normal_04",
+      "path": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\normal\\normal_04.mp4"
+    },
+    {
+      "state": "normal",
+      "video_id": "normal_05",
+      "path": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\normal\\normal_05.mp4"
+    },
+    {
+      "state": "current_up",
+      "video_id": "up_01",
+      "path": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\current_up\\up_01.mp4"
+    },
+    {
+      "state": "current_up",
+      "video_id": "up_02",
+      "path": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\current_up\\up_02.mp4"
+    },
+    {
+      "state": "current_up",
+      "video_id": "up_03",
+      "path": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\current_up\\up_03.mp4"
+    },
+    {
+      "state": "current_up",
+      "video_id": "up_04",
+      "path": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\current_up\\up_04.mp4"
+    },
+    {
+      "state": "current_up",
+      "video_id": "up_05",
+      "path": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\current_up\\up_05.mp4"
+    },
+    {
+      "state": "current_down",
+      "video_id": "down_01",
+      "path": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\current_down\\down_01.mp4"
+    },
+    {
+      "state": "current_down",
+      "video_id": "down_02",
+      "path": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\current_down\\down_02.mp4"
+    },
+    {
+      "state": "current_down",
+      "video_id": "down_03",
+      "path": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\current_down\\down_03.mp4"
+    },
+    {
+      "state": "current_down",
+      "video_id": "down_04",
+      "path": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\current_down\\down_04.mp4"
+    },
+    {
+      "state": "current_down",
+      "video_id": "down_05",
+      "path": "D:\\program\\MeltPoolAnalyzer\\data\\experiments\\current_study\\current_down\\down_05.mp4"
+    }
+  ],
+  "processed_frames": 12001,
+  "error_count": 0,
+  "versions": {
+    "model_version": "meltpool-seg-best-v1.0.0",
+    "calibration_version": "1.0.0",
+    "recipe_version": "recipe-default-v0"
+  }
+}

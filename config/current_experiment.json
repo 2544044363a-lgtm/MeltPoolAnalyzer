@@ -1,0 +1,23 @@
+{
+  "experiment_id": "current_study_001",
+  "states": {
+    "normal": {
+      "label": "正常电流",
+      "source_dir": "data/experiments/current_study/normal"
+    },
+    "current_up": {
+      "label": "电流增加",
+      "source_dir": "data/experiments/current_study/current_up"
+    },
+    "current_down": {
+      "label": "电流减少",
+      "source_dir": "data/experiments/current_study/current_down"
+    }
+  },
+  "analysis": {
+    "sample_fps": null,
+    "stable_start_s": 0.0,
+    "stable_end_s": null,
+    "window_size_frames": 30
+  }
+}

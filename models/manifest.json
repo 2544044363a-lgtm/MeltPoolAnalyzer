@@ -1,0 +1,33 @@
+{
+  "model_id": "meltpool-seg-yolov8nD",
+  "model_version": "meltpool-seg-yolov8nD-v1.0.0",
+  "backend": "onnx",
+  "task": "segmentation",
+  "input_size": {
+    "width": 640,
+    "height": 640
+  },
+  "classes": [
+    "melt_pool"
+  ],
+  "files": [
+    {
+      "path": "yolov8nD.onnx",
+      "sha256": "TBD",
+      "size_bytes": 13287613
+    },
+    {
+      "path": "yolov8nD.pt",
+      "sha256": "TBD",
+      "size_bytes": 6799604
+    }
+  ],
+  "dataset_version": "meltpool-combined-v1",
+  "metrics": {
+    "mask_iou": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "mAP50": 0.0
+  },
+  "notes": "YOLOv8nD-seg trained on meltpool dataset. Metrics placeholder; update after evaluation."
+}

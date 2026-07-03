@@ -1,0 +1,23 @@
+{
+  "experiment_id": "current_study_001",
+  "states": {
+    "normal": {
+      "label": "normal current",
+      "source_dir": "data/experiments/current_study/normal"
+    },
+    "current_up": {
+      "label": "current increased",
+      "source_dir": "data/experiments/current_study/current_up"
+    },
+    "current_down": {
+      "label": "current decreased",
+      "source_dir": "data/experiments/current_study/current_down"
+    }
+  },
+  "analysis": {
+    "sample_fps": null,
+    "stable_start_s": 0.0,
+    "stable_end_s": null,
+    "window_size_frames": 30
+  }
+}

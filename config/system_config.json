@@ -1,0 +1,37 @@
+{
+  "database": {
+    "path": "output/database/meltpool.db",
+    "max_size_mb": 1024,
+    "batch_size": 50,
+    "flush_interval_s": 2.0
+  },
+  "logging": {
+    "level": "INFO",
+    "log_dir": "output/logs",
+    "rotation": "midnight",
+    "backup_count": 30,
+    "structured_events": true
+  },
+  "storage": {
+    "disk_warning_threshold_gb": 5.0,
+    "disk_critical_threshold_gb": 1.0,
+    "screenshot_policy": "ng_only",
+    "screenshot_interval_frames": 100,
+    "video_clip_enabled": false
+  },
+  "performance": {
+    "target_fps": 20,
+    "max_queue_size_capture": 16,
+    "max_queue_size_inference": 4,
+    "max_queue_size_storage": 64
+  },
+  "ui": {
+    "language": "zh_CN",
+    "theme": "industrial_dark",
+    "overlay_mask_alpha": 0.4,
+    "overlay_mask_color": "#FF0000",
+    "weld_line_color": "#00FF00",
+    "deviation_line_color": "#FFFF00",
+    "status_lamp_size": 24
+  }
+}
