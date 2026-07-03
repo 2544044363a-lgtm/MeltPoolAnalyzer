@@ -1,0 +1,31 @@
+# Model files (large binaries)
+models/*.onnx
+models/*.pt
+models/*.engine
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime output
+output/
+
+# IDE
+.vscode/
+.idea/
+
+# Virtual environment
+venv/
+.env/
+
+# Distribution
+dist/
+build/
+*.spec
+
+# OS
+Thumbs.db
+.DS_Store
+
+output/
